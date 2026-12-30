@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "files": {
+    "src/NFTMarketplace.sol": [
+      {
+        "kind": "statement",
+        "contract": "NFTMarketplace",
+        "function": "buyNFT",
+        "line_start": 94,
+        "line_end": 94,
+        "byte_start": 3587,
+        "byte_end": 3629,
+        "snippet": "revert transferFaild(success,  msg.sender)"
+      },
+      {
+        "kind": "branch",
+        "contract": "NFTMarketplace",
+        "function": "buyNFT",
+        "line_start": 94,
+        "line_end": 94,
+        "byte_start": 3564,
+        "byte_end": 3629,
+        "snippet": "if (success == false ) revert transferFaild(success,  msg.sender)",
+        "branch_id": 9,
+        "path_id": 0
+      }
+    ],
+    "src/mock/MockNFT.sol": [
+      {
+        "kind": "branch",
+        "contract": "MockNFT",
+        "function": "mint",
+        "line_start": 27,
+        "line_end": 27,
+        "byte_start": 771,
+        "byte_end": 817,
+        "snippet": "require(totalSupply > currentTokenId, \"limit\")",
+        "branch_id": 0,
+        "path_id": 0
+      },
+      {
+        "kind": "line",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 34,
+        "line_end": 34,
+        "byte_start": 990,
+        "byte_end": 1079,
+        "snippet": "function tokenURI(uint256 tokenId) public view virtual override returns (string memory) {"
+      },
+      {
+        "kind": "function",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 34,
+        "line_end": 40,
+        "byte_start": 990,
+        "byte_end": 1264,
+        "snippet": "function tokenURI(uint256 tokenId) public view virtual override returns (string memory) {"
+      },
+      {
+        "kind": "line",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 35,
+        "line_end": 35,
+        "byte_start": 1088,
+        "byte_end": 1110,
+        "snippet": "_requireOwned(tokenId)"
+      },
+      {
+        "kind": "line",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 37,
+        "line_end": 37,
+        "byte_start": 1121,
+        "byte_end": 1155,
+        "snippet": "string memory baseURI = _baseURI()"
+      },
+      {
+        "kind": "statement",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 37,
+        "line_end": 37,
+        "byte_start": 1145,
+        "byte_end": 1155,
+        "snippet": "_baseURI()"
+      },
+      {
+        "kind": "line",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 39,
+        "line_end": 39,
+        "byte_start": 1166,
+        "byte_end": 1257,
+        "snippet": "return bytes(baseURI).length > 0 ? string.concat(baseURI, tokenId.toString(), \".json\") : \"\""
+      },
+      {
+        "kind": "statement",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 39,
+        "line_end": 39,
+        "byte_start": 1173,
+        "byte_end": 1257,
+        "snippet": "bytes(baseURI).length > 0 ? string.concat(baseURI, tokenId.toString(), \".json\") : \"\""
+      },
+      {
+        "kind": "branch",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 39,
+        "line_end": 39,
+        "byte_start": 1173,
+        "byte_end": 1257,
+        "snippet": "bytes(baseURI).length > 0 ? string.concat(baseURI, tokenId.toString(), \".json\") : \"\"",
+        "branch_id": 1,
+        "path_id": 0
+      },
+      {
+        "kind": "branch",
+        "contract": "MockNFT",
+        "function": "tokenURI",
+        "line_start": 39,
+        "line_end": 39,
+        "byte_start": 1173,
+        "byte_end": 1257,
+        "snippet": "bytes(baseURI).length > 0 ? string.concat(baseURI, tokenId.toString(), \".json\") : \"\"",
+        "branch_id": 1,
+        "path_id": 1
+      },
+      {
+        "kind": "line",
+        "contract": "MockNFT",
+        "function": "_baseURI",
+        "line_start": 42,
+        "line_end": 42,
+        "byte_start": 1270,
+        "byte_end": 1346,
+        "snippet": "function _baseURI() internal view virtual override returns (string memory) {"
+      },
+      {
+        "kind": "function",
+        "contract": "MockNFT",
+        "function": "_baseURI",
+        "line_start": 42,
+        "line_end": 44,
+        "byte_start": 1270,
+        "byte_end": 1376,
+        "snippet": "function _baseURI() internal view virtual override returns (string memory) {"
+      },
+      {
+        "kind": "line",
+        "contract": "MockNFT",
+        "function": "_baseURI",
+        "line_start": 43,
+        "line_end": 43,
+        "byte_start": 1355,
+        "byte_end": 1369,
+        "snippet": "return baseUri"
+      }
+    ]
+  }
+}
